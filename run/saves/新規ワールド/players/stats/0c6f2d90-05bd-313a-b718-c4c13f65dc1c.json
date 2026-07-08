@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 619,
+      "minecraft:walk_one_cm": 2373,
+      "minecraft:total_world_time": 638,
+      "minecraft:leave_game": 2,
+      "minecraft:play_time": 619,
+      "minecraft:time_since_death": 619
+    },
+    "minecraft:picked_up": {
+      "minecraft:coal": 12
+    },
+    "minecraft:used": {
+      "minecraft:netherite_pickaxe": 172,
+      "minecraft:diamond_shovel": 1
+    },
+    "minecraft:mined": {
+      "minecraft:dirt": 1,
+      "minecraft:coal_ore": 13,
+      "minecraft:stone": 159
+    }
+  },
+  "DataVersion": 4903
+}

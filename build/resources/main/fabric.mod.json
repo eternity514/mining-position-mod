@@ -5,7 +5,7 @@
 	"name": "mining-potion-mod",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
-		"Me!"
+		"byakko514"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
@@ -17,18 +17,8 @@
 	"entrypoints": {
 		"main": [
 			"sol.miningpotion.MiningPotionMod"
-		],
-		"client": [
-			"sol.miningpotion.client.MiningPotionModClient"
 		]
 	},
-	"mixins": [
-		"mining-potion-mod.mixins.json",
-		{
-			"config": "mining-potion-mod.client.mixins.json",
-			"environment": "client"
-		}
-	],
 	"depends": {
 		"fabricloader": ">=0.19.3",
 		"minecraft": "~26.2",

@@ -25,7 +25,7 @@ public class MiningPotionMod implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
-		LOGGER.info("Hello Fabric world!");
+		LOGGER.info("指先が 穿ち貫く 直腸を");
 
 		ServerTickEvents.END_SERVER_TICK.register(server -> {
 			if (server.getTickCount() % 20 != 0) return;
@@ -39,7 +39,7 @@ public class MiningPotionMod implements ModInitializer {
 					player.addEffect(new MobEffectInstance(
 							MobEffects.HASTE,
 							duration,
-							2,
+							1,
 							true,
 							false
 					));
