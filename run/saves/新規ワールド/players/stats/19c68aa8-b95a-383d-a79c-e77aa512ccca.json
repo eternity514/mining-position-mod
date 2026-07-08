@@ -1,0 +1,42 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:diorite": 1,
+      "minecraft:dirt": 104,
+      "minecraft:cobblestone": 101,
+      "minecraft:flint": 1,
+      "minecraft:granite": 109,
+      "minecraft:gravel": 3,
+      "minecraft:raw_copper": 41,
+      "minecraft:andesite": 95
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1920,
+      "minecraft:walk_one_cm": 18659,
+      "minecraft:total_world_time": 1936,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 1920,
+      "minecraft:jump": 4,
+      "minecraft:time_since_death": 1920
+    },
+    "minecraft:used": {
+      "minecraft:diamond_pickaxe": 522,
+      "minecraft:potion": 1,
+      "minecraft:diamond_shovel": 80
+    },
+    "minecraft:broken": {
+      "minecraft:diamond_pickaxe": 1
+    },
+    "minecraft:mined": {
+      "minecraft:gravel": 2,
+      "minecraft:granite": 220,
+      "minecraft:dirt": 64,
+      "minecraft:andesite": 92,
+      "minecraft:diorite": 11,
+      "minecraft:grass_block": 35,
+      "minecraft:copper_ore": 15,
+      "minecraft:stone": 163
+    }
+  },
+  "DataVersion": 4903
+}

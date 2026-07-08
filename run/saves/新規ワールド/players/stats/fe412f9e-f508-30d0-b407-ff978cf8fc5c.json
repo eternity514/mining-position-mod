@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:emerald_ore": 2,
+      "minecraft:dirt": 16,
+      "minecraft:grass_block": 15,
+      "minecraft:iron_ore": 2,
+      "minecraft:stone": 94
+    },
+    "minecraft:dropped": {
+      "minecraft:cobblestone": 64
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1756,
+      "minecraft:fall_one_cm": 750,
+      "minecraft:walk_one_cm": 8602,
+      "minecraft:total_world_time": 1766,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 1756,
+      "minecraft:jump": 17,
+      "minecraft:time_since_death": 1756,
+      "minecraft:drop": 1
+    },
+    "minecraft:used": {
+      "minecraft:diamond_pickaxe": 70,
+      "minecraft:potion": 1,
+      "minecraft:netherite_pickaxe": 28,
+      "minecraft:blue_egg": 2,
+      "minecraft:diamond_shovel": 31
+    },
+    "minecraft:picked_up": {
+      "minecraft:blue_egg": 2,
+      "minecraft:cobblestone": 127
+    }
+  },
+  "DataVersion": 4903
+}

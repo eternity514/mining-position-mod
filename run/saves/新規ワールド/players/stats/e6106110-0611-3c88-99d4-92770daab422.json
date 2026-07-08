@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 584,
+      "minecraft:walk_one_cm": 1238,
+      "minecraft:total_world_time": 604,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 584,
+      "minecraft:time_since_death": 584
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 25,
+      "minecraft:wheat_seeds": 1
+    },
+    "minecraft:mined": {
+      "minecraft:grass_block": 28
+    }
+  },
+  "DataVersion": 4903
+}

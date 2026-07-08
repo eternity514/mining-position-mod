@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:cobblestone": 4
+    },
+    "minecraft:used": {
+      "minecraft:white_bed": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sleep_in_bed": 1,
+      "minecraft:time_since_rest": 172,
+      "minecraft:walk_one_cm": 832,
+      "minecraft:total_world_time": 1287,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 488,
+      "minecraft:time_since_death": 488
+    }
+  },
+  "DataVersion": 4903
+}

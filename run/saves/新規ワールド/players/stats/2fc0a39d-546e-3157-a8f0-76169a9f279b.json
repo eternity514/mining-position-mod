@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:andesite": 1,
+      "minecraft:stone": 29
+    },
+    "minecraft:picked_up": {
+      "minecraft:cobblestone": 57,
+      "minecraft:andesite": 2
+    },
+    "minecraft:used": {
+      "minecraft:diamond_pickaxe": 30
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 57,
+      "minecraft:time_since_rest": 417,
+      "minecraft:walk_one_cm": 2941,
+      "minecraft:total_world_time": 502,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 417,
+      "minecraft:time_since_death": 417
+    }
+  },
+  "DataVersion": 4903
+}

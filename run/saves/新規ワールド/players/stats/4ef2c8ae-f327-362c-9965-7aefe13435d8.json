@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:cobblestone": 8,
+      "minecraft:granite": 5,
+      "minecraft:andesite": 5
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 165,
+      "minecraft:time_since_rest": 136,
+      "minecraft:walk_one_cm": 947,
+      "minecraft:total_world_time": 148,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 136,
+      "minecraft:time_since_death": 136
+    }
+  },
+  "DataVersion": 4903
+}

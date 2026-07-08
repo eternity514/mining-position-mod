@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:coal": 1,
+      "minecraft:cobblestone": 77
+    },
+    "minecraft:mined": {
+      "minecraft:coal_ore": 1,
+      "minecraft:stone": 105
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 334,
+      "minecraft:walk_one_cm": 1715,
+      "minecraft:total_world_time": 349,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_on_water_one_cm": 107,
+      "minecraft:play_time": 334,
+      "minecraft:jump": 3,
+      "minecraft:time_since_death": 334
+    },
+    "minecraft:used": {
+      "minecraft:diamond_pickaxe": 106
+    }
+  },
+  "DataVersion": 4903
+}
